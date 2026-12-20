@@ -27,10 +27,10 @@
 
 <br/>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=diegojunges&show_icons=true&locale=en&layout=compact" alt="diegojunges" /></p>
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=die6ojunges&show_icons=true&locale=en&layout=compact" alt="die6ojunges" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=diegojunges&show_icons=true&locale=en" alt="diegojunges" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=die6ojunges&show_icons=true&locale=en" alt="die6ojunges" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=diegojunges&" alt="diegojunges" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=die6ojunges&" alt="die6ojunges" /></p>
 
 <br/>
