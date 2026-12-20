@@ -23,7 +23,7 @@
 
 <br/><br/>
 
-## Coding Activity
+### Coding Activity
 
 <br/>
 
